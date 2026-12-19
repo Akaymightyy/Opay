@@ -1,0 +1,66 @@
+{
+  "name": "OPay Wallet",
+  "short_name": "OPay",
+  "description": "OPay Wallet — Mobile money, payments & transfers",
+  "id": "/",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "fullscreen"],
+  "orientation": "portrait",
+  "background_color": "#121212",
+  "theme_color": "#1FC08E",
+  "categories": ["finance", "productivity", "utilities"],
+  "lang": "en",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Transfer to Bank",
+      "short_name": "To Bank",
+      "description": "Transfer money to any bank account",
+      "url": "./index.html#transfer-bank",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Buy Airtime",
+      "short_name": "Airtime",
+      "description": "Top up your phone airtime",
+      "url": "./index.html#airtime",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "OWealth Savings",
+      "short_name": "OWealth",
+      "description": "Save and earn up to 15% p.a.",
+      "url": "./index.html#owealth",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
