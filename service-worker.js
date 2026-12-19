@@ -10,7 +10,7 @@
  *  - Clean up old caches on activate
  */
 
-const CACHE_NAME = 'opay-wallet-v4';
+const CACHE_NAME = 'opay-wallet-v5';
 const APP_SHELL = [
   './',
   './index.html',
